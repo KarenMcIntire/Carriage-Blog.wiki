@@ -1,0 +1,13 @@
+If you have a vending machine at your place you know how much it is difficult to deal with the vending machine problems. It is quite possible that something goes wrong with it and running your business can be extremely difficult with a broken vending machine. However, you can use some handy tips and tricks to make the vending machine works again. You do not need any professional technician to repair the vending machine if you know how to fix it yourself which is not much of a difficult task. Here are a few things that you can do on your own to make sure that the vending machines are in a working position again before calling the professionals.
+<p style="text-align: center;"><img class="" src="http://www.todayifoundout.com/wp-content/uploads/2017/08/vending-machine-of-death.png" width="507" height="339" /></p>
+<strong><u>Check the Power of the Vending Machine:</u></strong>
+
+Although it is obvious but still easy enough to be overlooked. If your vending machine is not working, maybe there is a problem with the electricity supply. Vending machines usually work with coins, dollars bills or cards and have a control board which needs energy to operate. If the circuit got tripped or the machine is simply unplugged, it may not getting the necessary power supply to function. It is also quite possible that the connection got damaged or become loose with everyday use. Make sure that the machine is getting power to work before investing any more time on its repairing.
+
+<strong><u>Clean the Coin Insertion Slot:</u></strong>
+
+The coin or money insertion slot of the machine may get filthy over time and often cause problems in taking any further coins or money which may be a cause of troublesome vending machine. Whenever you replenish the coin or currency from the machine, make sure to clean the insertion slot as well with a damp cloth to ensure a smooth pathway for the coins or currency.
+
+<strong><u>Test the Motors of Vending Machines:</u></strong>
+
+In case of snacks or beverages vending machines, the items drop down when you select them. If there is a problem in its functionality, try to test the motors behind the machine one by one.  Take off the motor cover and press the motor switch one by one. The vending process will begin and you will see if there is any problem with a particular switch or with the machine itself. You can consult JustNowVending for any vending machine business related queries and you can <a href="https://www.justnowvending.com.au/">see them here</a>.
